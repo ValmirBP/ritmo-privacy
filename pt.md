@@ -7,7 +7,7 @@ lang: pt-BR
 
 [English](./)
 
-Data de vigência: 30 de novembro de 2026
+Data de vigência: 2 de dezembro de 2026
 
 O Ritmo é um app de condicionamento físico que ajuda a planejar treinos, acompanhar alimentação,
 água, peso e jejum, e tirar dúvidas sobre treino e nutrição com um assistente. Esta política
@@ -47,8 +47,8 @@ saúde.
 No Android você pode ligar o Ritmo ao Health Connect. Somente depois que você permitir, o Ritmo:
 
 - **lê** passos, calorias ativas, distância, peso, frequência cardíaca, frequência cardíaca em
-  repouso e sono, para mostrar esses dados no app, sugerir o seu peso mais recente e estimar a sua
-  recuperação do dia;
+  repouso, sono e sessões de exercício, para mostrar esses dados no app, contar os treinos que você
+  registra em outros apps, sugerir o seu peso mais recente e estimar a sua recuperação do dia;
 - **grava** cada treino concluído como uma sessão de exercício com as calorias ativas, para que ele
   apareça nos seus outros apps de saúde.
 

@@ -7,7 +7,7 @@ lang: en
 
 [Português](pt)
 
-Effective date: November 30, 2026
+Effective date: December 2, 2026
 
 Ritmo is a fitness app that helps you plan workouts, track food, water, weight and fasting, and
 ask an assistant about training and nutrition. This policy explains what the app does with your
@@ -44,8 +44,9 @@ professional.
 
 On Android you can connect Ritmo to Health Connect. Only after you allow it, Ritmo:
 
-- **reads** steps, active calories burned, distance, weight, heart rate, resting heart rate and
-  sleep, to show them in the app, suggest your latest weight and estimate your daily recovery;
+- **reads** steps, active calories burned, distance, weight, heart rate, resting heart rate, sleep
+  and exercise sessions, to show them in the app, count workouts you record in other apps, suggest
+  your latest weight and estimate your daily recovery;
 - **writes** each finished workout as an exercise session with its active calories, so it appears
   in your other health apps.
 
